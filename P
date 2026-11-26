@@ -1,5 +1,5 @@
 {
   "x": " http://cloud.nubeszxenn.my.id:3056",
-  "ws": "ws://cloud.nubeszxenn.my.id:3056", 
+  "ws": "wss://cloud.nubeszxenn.my.id:3056", 
   "rat": "http://cloud.nubeszxenn.my.id:3056"
 }
