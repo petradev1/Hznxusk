@@ -1,5 +1,5 @@
 {
-  "x": " http://cloud.nubeszxenn.my.id:3056",
-  "ws": "wss://cloud.nubeszxenn.my.id:3056", 
-  "rat": "http://cloud.nubeszxenn.my.id:3056"
+  "x": " http://starlightcadangan.rexypediaa.biz.id:25565",
+  "ws": "ws://starlightcadangan.rexypediaa.biz.id:25565", 
+  "rat": "http://starlightcadangan.rexypediaa.biz.id:25565"
 }
