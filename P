@@ -1,5 +1,5 @@
 {
-  "x": " http://starlightcadangan.rexypediaa.biz.id:25565",
-  "ws": "ws://starlightcadangan.rexypediaa.biz.id:25565", 
-  "rat": "http://starlightcadangan.rexypediaa.biz.id:25565"
+  "x": "http://hostinger.szxennofficial.id:3040",
+  "ws": "ws://hostinger.szxennofficial.id:3040", 
+  "rat": "http://hostinger.szxennofficial.id:3040"
 }
