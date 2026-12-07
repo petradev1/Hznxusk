@@ -1,5 +1,5 @@
 {
-  "x": "http://hostinger.szxennofficial.id:3040",
-  "ws": "ws://hostinger.szxennofficial.id:3040", 
-  "rat": "http://hostinger.szxennofficial.id:3040"
+  "x": "https://cp.zyrostore.id:3553",
+  "ws": " http://cp.zyrostore.id:3553", 
+  "rat": "https://cp.zyrostore.id:3553"
 }
