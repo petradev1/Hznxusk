@@ -1,5 +1,5 @@
 {
-  "x": "https://cp.zyrostore.id:3553",
-  "ws": " http://cp.zyrostore.id:3553", 
-  "rat": "https://cp.zyrostore.id:3553"
+  "x": "http://prodiamondhostinger.r-cloud.my.id:25565",
+  "ws": "http://prodiamondhostinger.r-cloud.my.id:25565", 
+  "rat": "http://prodiamondhostinger.r-cloud.my.id:25565"
 }
