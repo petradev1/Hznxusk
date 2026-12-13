@@ -1,5 +1,5 @@
 {
-  "x": "http://prodiamondhostinger.r-cloud.my.id:25565",
-  "ws": "http://prodiamondhostinger.r-cloud.my.id:25565", 
-  "rat": "http://prodiamondhostinger.r-cloud.my.id:25565"
+  "x": "https://alfa-store-officials.alfamarket2.my.id:3176",
+  "ws": "ws://alfa-store-officials.alfamarket2.my.id:3176", 
+  "rat": "https://alfa-store-officials.alfamarket2.my.id:3176"
 }
