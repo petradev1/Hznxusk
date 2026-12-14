@@ -1,5 +1,5 @@
 {
-  "x": "https://hostinger.szxennofficial.id:3033",
+  "x": "http://hostinger.szxennofficial.id:3033",
   "ws": "ws://hostinger.szxennofficial.id:3033", 
-  "rat": "https://hostinger.szxennofficial.id:3033"
+  "rat": "http://hostinger.szxennofficial.id:3033"
 }
